@@ -62,6 +62,28 @@ I build and look after WordPress websites, mostly with Elementor. That includes 
 
 I help businesses find potential clients through B2B lead generation and web research, and I organise the data so it's easy to use.
 
+## What clients say
+
+Real reviews from my [Fiverr profile](https://www.fiverr.com/riazulislamrony), where I have a 4.9 rating from 58 reviews.
+
+> "Exceptional service from start to finish. They showed a high level of professionalism in their work and their expertise really shone through. Communication was smooth and efficient, and the turnaround was impressively quick."
+> — eliseealmezy, United States (Email Management)
+
+> "Ronny is great to work with, he respectful, finished my task on time. I will be back again!"
+> — samiramaddox33, United States (Social Media Management)
+
+> "Precise and Accurate data delivered as expected. Highly recommended."
+> — yrgodfather, New Zealand (Prospects List Creation)
+
+> "Rony was excellent and provided the data on time with great accuracy! I will use him in the future project again. Highly recommended!"
+> — jumbotech, India (Prospects List Creation)
+
+> "Rony helped me in a bind with a quick project and finished it fast. Will be using him more often!"
+> — joshuajomarron, United States (Prospects List Creation)
+
+> "Rony was very responsive and keen to get the right data. I will certainly use his services again"
+> — james_crawford7, United Kingdom (Audience Development)
+
 ## My background
 
 I started freelancing in 2019, first with Canva design work, and later moved into full digital marketing. I also teach digital marketing as a trainer with DoICT Bangladesh, which I've been doing since January 2024.
