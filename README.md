@@ -10,6 +10,8 @@ This page is a simple overview of the kind of work I do, with samples below. I'l
 
 These are infographics I designed and published on my LinkedIn as part of a daily marketing tips series for small businesses. Each one is built around a practical tip, a real statistic with its source, and a simple example.
 
+You can see the full set of 34 samples in my [social media design samples repository](https://github.com/riazulislamrony/social-media-design-samples).
+
 ### Design for scrollers
 ![Design for scrollers](samples/day38-infographic.png)
 
